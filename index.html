@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetioLIQ | Smart Petiole Analysis</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module" src="app.js"></script>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>🌱 PetioLIQ</h1>
+        <p>Smart Petiole Nutrient Intelligence</p>
+    </div>
+
+    <div id="connectionStatus">
+        Connecting...
+    </div>
+</header>
+
+
+<main>
+
+    <!-- Latest Sample -->
+
+    <section class="hero">
+
+        <div>
+            <p class="small">LATEST SAMPLE</p>
+
+            <h2 id="sampleId">
+                Waiting for sample...
+            </h2>
+
+            <p id="timestamp">
+                --
+            </p>
+        </div>
+
+        <div class="status">
+            <span id="systemStatus">
+                ● Waiting
+            </span>
+        </div>
+
+    </section>
+
+
+    <!-- NPK -->
+
+    <section>
+
+        <h2 class="sectionTitle">
+            Nutrient Status
+        </h2>
+
+        <div class="nutrientGrid">
+
+            <div class="nutrient nitrogen">
+
+                <p>NITROGEN</p>
+
+                <h2 id="nitrogen">
+                    --
+                </h2>
+
+                <span id="nStatus">
+                    Waiting
+                </span>
+
+            </div>
+
+
+            <div class="nutrient phosphorus">
+
+                <p>PHOSPHORUS</p>
+
+                <h2 id="phosphorus">
+                    --
+                </h2>
+
+                <span id="pStatus">
+                    Waiting
+                </span>
+
+            </div>
+
+
+            <div class="nutrient potassium">
+
+                <p>POTASSIUM</p>
+
+                <h2 id="potassium">
+                    --
+                </h2>
+
+                <span id="kStatus">
+                    Waiting
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Recommendation -->
+
+    <section class="recommendation">
+
+        <h2>🤖 AI Fertilizer Recommendation</h2>
+
+        <div id="recommendation">
+
+            Waiting for sensor data...
+
+        </div>
+
+    </section>
+
+
+    <!-- Spectrum -->
+
+    <section>
+
+        <h2 class="sectionTitle">
+            18-Channel Spectral Data
+        </h2>
+
+        <div class="tableContainer">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Channel</th>
+                        <th>Wavelength</th>
+                        <th>Value</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="spectrumTable">
+
+                    <tr>
+                        <td colspan="3">
+                            Waiting for sensor data...
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- Device -->
+
+    <section class="device">
+
+        <h2>Device Information</h2>
+
+        <div class="deviceGrid">
+
+            <div>
+                <span>Sensor</span>
+                <strong>AS7265X</strong>
+            </div>
+
+            <div>
+                <span>Controller</span>
+                <strong>ESP32</strong>
+            </div>
+
+            <div>
+                <span>Database</span>
+                <strong>Firestore</strong>
+            </div>
+
+            <div>
+                <span>Project</span>
+                <strong>petiolIq</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <p>
+        PetioLIQ © 2026 | Smart Agriculture Intelligence
+    </p>
+
+</footer>
+
+</body>
+
+</html>
